@@ -1,0 +1,81 @@
+{
+  "name": "dsh-claude-atelier",
+  "version": "3.0.1",
+  "description": "An unofficial Claude Desktop-style skin for DeepSeek Harness with light and dark themes, a measured 288px sidebar and 656px home composer, display-only Sonnet 5.6 aliases, an account-menu language switch, and a local one-click upgrade.",
+  "author": {
+    "name": "haijiaoshou",
+    "url": "https://github.com/haijiaoshou"
+  },
+  "homepage": "https://github.com/haijiaoshou/dsh-claude-atelier#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haijiaoshou/dsh-claude-atelier.git"
+  },
+  "bugs": {
+    "url": "https://github.com/haijiaoshou/dsh-claude-atelier/issues"
+  },
+  "type": "module",
+  "main": "index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "fonts",
+    "src",
+    "scripts",
+    "compat",
+    "updater",
+    "screenshots.json",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "docs",
+    "安装皮肤.cmd",
+    "一键升级匹配.cmd"
+  ],
+  "engines": {
+    "dsh": ">=0.3.0-rc.5 <0.5.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "claude",
+    "claude-desktop",
+    "skin",
+    "bilingual"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "prepack": "node scripts/build.mjs && node scripts/verify.mjs",
+    "upgrade:check": "pwsh -NoLogo -NoProfile -ExecutionPolicy Bypass -File scripts/upgrade-match.ps1 -Action check"
+  }
+}

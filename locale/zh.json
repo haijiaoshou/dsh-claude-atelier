@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Claude Desktop Atelier 3 · 当前版外观",
+    "description": "适用于 DeepSeek Harness 的非官方当前 Claude Desktop 外观皮肤：实测 288px 侧栏、炭色界面、656px 紧凑主页输入框、仅用于展示的 Sonnet 5.6 别名、当前登录账号后显示 Pro、对话/代码图标上的原生应用与编辑菜单、侧栏折叠后的展开按钮、账号弹框内中英切换，以及设置页中的本地一键升级。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

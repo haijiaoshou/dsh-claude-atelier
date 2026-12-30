@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Claude Desktop Atelier 3",
+    "description": "An unofficial current Claude Desktop-style skin for DeepSeek Harness: a measured 288px sidebar, charcoal surfaces, a compact 656px home composer, display-only Sonnet 5.6 aliases, a Pro suffix on the signed-in account, native Application/Edit menus on the Chat/Code icons, a sidebar reopen control after collapse, an account-menu Chinese/English switch, and a local one-click upgrade in Settings.",
+    "detail": "docs/DETAIL.md"
+  }
+}

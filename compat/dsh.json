@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "skin": "dsh-claude-atelier",
+  "skinVersion": "3.0.1",
+  "designReference": "Current Claude Desktop Windows app (measured live 2026-12-30) with Sonnet 5.6",
+  "tested": [
+    {
+      "dsh": "0.4.0-rc.2",
+      "platform": "Windows Desktop (Electron, fullscreen 3840x2088 / CSS 2560x1392 / DPR 1.5)",
+      "verifiedAt": "2026-12-30",
+      "level": "full",
+      "notes": "Atelier 3.0.1 on DSH 0.4.0-rc.2: verified live that (1) collapsing the sidebar shows a fixed visible reopen control and clicking it restores the full sidebar repeatedly without restart, with injected View all / account suffix order staying correct after re-render; (2) the home Free plan / Upgrade pill is gone; (3) the signed-in account label is extended with the display-only Pro suffix; (4) Try and Beta badges are removed; (5) DSH's native Windows Application / Edit caption buttons are moved to the Chat and Code icons in the sidebar topbar and both open their real native popup menus at the new anchors, with no original top-left Application / Edit labels. All static checks and packaged archive verification pass; one same-origin local upgrade fetch remains."
+    },
+    {
+      "dsh": "0.4.0-rc.1",
+      "platform": "Windows Desktop (Electron, fullscreen 3840x2088)",
+      "verifiedAt": "2026-12-28",
+      "level": "full",
+      "notes": "2.0.1 fixes verified live on 0.4.0-rc.1: fullscreen CSS 2560x1392 at DPR 1.5 -> --cu=1px; flow/bubble 18.5px, composer input 21px, model trigger 18.5px, tool title 17px, sidebar 378px, chat composer 876px. Running DOM remained raw DeepSeek text (display:none, width 0) while the CSS pseudo-element showed Claude. 2.2.0 restores the native DSH plugin detail with Settings and Overview tabs, the version/source rail and a localized rich overview document; the plugins.bundle.settings upgrade contribution is restyled to native DSH controls. Verified live on the same runtime."
+    },
+    {
+      "dsh": "0.3.0-rc.5",
+      "platform": "Windows Desktop (Electron)",
+      "verifiedAt": "2026-12-25",
+      "level": "full",
+      "notes": "2.0.0 full visual baseline: light/dark landing, running/completed chat, model chooser, account-popup language switch zh<->en, collapsed sidebar. 2.0.1 changes only the shared CSS scale ceiling and the status overlay selector on the same verified V4vHZW_runningContent DOM; not separately cold-started on 0.3.0-rc.5 after the machine updated to 0.4.0-rc.1."
+    }
+  ],
+  "allowed": {
+    "min": "0.3.0-rc.5",
+    "maxExclusive": "0.5.0"
+  },
+  "anchors": {
+    "public": [
+      "sidebar.footer.action (no longer used by this skin)",
+      "conversation.input.model.label",
+      "plugins.bundle.settings",
+      "ctx.theme.overrideTokens",
+      "ctx.locale.getSnapshot/subscribe/setLocale"
+    ],
+    "layoutModules": [
+      "mP3x-q_frame/data-sidebar-collapsed",
+      "wtg9ga_root/wtg9ga_brand/wtg9ga_newSession/wtg9ga_panelEntry/wnFoaW_sessionRow/_5Qcc8a_trigger",
+      "an3WzG_composerHero/WOwLGG_titleGroup/GRgSLq_card/GRgSLq_placeholder/_9r0rkG_trigger"
+    ],
+    "transcriptModules": [
+      "V4vHZW_column/V4vHZW_flowItem/V4vHZW_runningContent/V4vHZW_runningText",
+      "LOmM4q_userStack/_0b_jRq_bubble",
+      "GRA1Wq_markdown",
+      "WnIAvG_root/VJlF5q_root/hKdVjq_root",
+      "i9XceG_portal (account popup detection)"
+    ]
+  },
+  "policy": "Direct selectors target the verified DSH 0.3.0-rc.5 and 0.4.0-rc.1 Windows Desktop builds. On an untested DSH version the upgrade script refuses to claim a match unless -AllowUntested is given; the palette, locale switch and model alias slot are public-API fallbacks, while pixel-level layout needs fresh calibration."
+}

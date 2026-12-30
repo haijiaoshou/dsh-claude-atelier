@@ -1,0 +1,4 @@
+{
+  "comment": "Optional extra local folders searched by the in-app updater. Each folder may be an extracted dsh-claude-atelier package or contain a package/ child. Paths may use %VAR% environment variables. The updater always checks DSH_CLAUDE_ATELIER_UPDATE_DIR, <plugin>/updates, a sibling releases folder, Downloads and Desktop without adding them here.",
+  "roots": []
+}

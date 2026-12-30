@@ -1,0 +1,4 @@
+# Claude Atelier — a client-only theme bundle.
+- insert:
+    - id: claude-atelier
+      name: 'dsh-claude-atelier'
